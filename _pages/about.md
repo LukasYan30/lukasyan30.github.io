@@ -21,6 +21,8 @@ Hi, I am Hailong Yan (严海龙), currently pursuing my Master's degree in the S
 
 **Research interests:** **Generative AI** (MorphSIG, AnimeAgent, AlphaStyle, Spiritus), **Efficient Visual Model** (MobileIE, IGDNet, LiteIE), **Representation Learning** (Align by Rank), **World Model** (Potential) and **Embodied AI** (Potential).
 
+<span style="color: red;"><strong>I am seeking Ph.D. opportunities starting in Fall 2027.</strong> If my background and research interests align with your group, I would be grateful for the opportunity to discuss potential Ph.D. positions. <strong>Email: yanhailong@std.uestc.edu.cn, WeChat: Hllukasyan</strong></span>
+
 **I am seeking Ph.D. opportunities starting in Fall 2027.** If my background and research interests align with your group, I would be grateful for the opportunity to discuss potential Ph.D. positions. **Email: yanhailong@std.uestc.edu.cn, WeChat: Hllukasyan**
 
 # 🔥 News
@@ -57,7 +59,7 @@ Hi, I am Hailong Yan (严海龙), currently pursuing my Master's degree in the S
 
 
 # Experience
-- *2026.06 - Present*, Research Intern, [TiMi L1 Studio @ Tencent, ](https://timi.qq.com/) China.
+- *2026.06 - Present*, Research Intern, [IEG-TiMi L1 Studio @ Tencent, ](https://timi.qq.com/) China.
 - *2025.07 - 2026.03*, Research Intern, [BlueImage Lab @ vivo, ](https://github.com/vivoCameraResearch) China.
 
 # Academic Services
