@@ -23,7 +23,6 @@ Hi, I am Hailong Yan (严海龙), currently pursuing my Master's degree in the S
 
 <span style="color: red;"><strong>I am seeking Ph.D. opportunities starting in Fall 2027.</strong> If my background and research interests align with your group, I would be grateful for the opportunity to discuss potential Ph.D. positions. <strong>Email: yanhailong@std.uestc.edu.cn, WeChat: Hllukasyan</strong></span>
 
-**I am seeking Ph.D. opportunities starting in Fall 2027.** If my background and research interests align with your group, I would be grateful for the opportunity to discuss potential Ph.D. positions. **Email: yanhailong@std.uestc.edu.cn, WeChat: Hllukasyan**
 
 # 🔥 News
 - *2026.10*: &nbsp;🎉🎉 I am honored to receive the **National Scholarship** and **First-Class Scholarship of UESTC**.
