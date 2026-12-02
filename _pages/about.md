@@ -63,5 +63,5 @@ Hi, I am Hailong Yan (严海龙), currently pursuing my Master's degree in the S
 
 # Academic Services
 - **Journals:** T-PAMI, T-IP, T-NNLS
-- **Conferences:** CVPR, NeurIPS, AAAI, ICASSP
+- **Conferences:** NeurIPS, AAAI, ICASSP
 
