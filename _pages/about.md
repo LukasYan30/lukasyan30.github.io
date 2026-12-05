@@ -62,6 +62,6 @@ Hi, I am Hailong Yan (严海龙), currently pursuing my Master's degree in the S
 - *2025.07 - 2026.03*, Research Intern, [BlueImage Lab @ vivo, ](https://github.com/vivoCameraResearch) China.
 
 # Academic Services
-- **Journals:** T-PAMI, T-IP, T-NNLS
+- **Journals:** T-PAMI, T-IP, T-NNLS, CEE, AAI
 - **Conferences:** NeurIPS, AAAI, ICASSP
 
